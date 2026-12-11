@@ -4,6 +4,8 @@ An MCP config is executable. `"command": "npx", "args": ["-y", "some-mcp-server"
 
 We wanted to know what that looks like in practice, so we collected the MCP configs that developers have committed to public GitHub repositories and checked every server in them against the public vulnerability and malware databases.
 
+Our [second study](https://github.com/nofly-org/agent-config-study) covers the rest of agent configuration: approval lists, skills, slash commands, subagents and plugin marketplaces.
+
 ## TL;DR
 
 - **10,239 config files from 9,411 public repos**, declaring **27,250 MCP servers** for Claude Code, Cursor, VS Code, Claude Desktop, Gemini CLI and Codex.
