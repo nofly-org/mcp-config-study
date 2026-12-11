@@ -1,0 +1,17 @@
+[
+  { "study": "mcp", "q": "mcpServers filename:.mcp.json", "shards": ["size:<400", "size:400..1000", "size:>1000"] },
+  { "study": "mcp", "q": "mcpServers filename:mcp.json path:.cursor", "shards": ["size:<600", "size:>599"] },
+  { "study": "mcp", "q": "servers filename:mcp.json path:.vscode", "shards": ["size:<600", "size:>599"] },
+  { "study": "mcp", "q": "mcpServers filename:claude_desktop_config.json", "shards": [""] },
+  { "study": "mcp", "q": "mcpServers filename:settings.json path:.gemini", "shards": [""] },
+  { "study": "mcp", "q": "mcp_servers filename:config.toml path:.codex", "shards": [""] },
+  { "study": "mcp", "q": "mcp-remote extension:json -filename:package.json -filename:package-lock.json", "shards": ["size:<500", "size:500..1500", "size:>1500"] },
+  { "study": "rules", "q": "the filename:CLAUDE.md", "shards": ["size:<2000", "size:2000..6000", "size:>6000"] },
+  { "study": "rules", "q": "the filename:AGENTS.md", "shards": ["size:<2000", "size:2000..6000", "size:>6000"] },
+  { "study": "rules", "q": "the filename:.cursorrules", "shards": ["size:<1500", "size:>1499"] },
+  { "study": "rules", "q": "the filename:copilot-instructions.md", "shards": ["size:<2000", "size:>1999"] },
+  { "study": "rules", "q": "the extension:mdc path:.cursor/rules", "shards": ["size:<1500", "size:>1499"] },
+  { "study": "rules", "q": "the filename:GEMINI.md", "shards": [""] },
+  { "study": "rules", "q": "the filename:.windsurfrules", "shards": [""] },
+  { "study": "rules", "q": "the filename:.clinerules", "shards": [""] }
+]

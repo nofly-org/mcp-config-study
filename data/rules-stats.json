@@ -1,0 +1,100 @@
+{
+  "generated": "2026-12-11T15:14:14.497Z",
+  "files": 12242,
+  "repos": 11248,
+  "uniqueBlobs": 10772,
+  "byKind": {
+    "CLAUDE.md": {
+      "files": 2301,
+      "repos": 2261,
+      "withHtmlComments": 178,
+      "aiDirectedHiddenComments": 8,
+      "invisibleChars": 1,
+      "flagged": 0
+    },
+    "other": {
+      "files": 761,
+      "repos": 575,
+      "withHtmlComments": 67,
+      "aiDirectedHiddenComments": 1,
+      "invisibleChars": 2,
+      "flagged": 0
+    },
+    "AGENTS.md": {
+      "files": 2076,
+      "repos": 2015,
+      "withHtmlComments": 246,
+      "aiDirectedHiddenComments": 6,
+      "invisibleChars": 2,
+      "flagged": 2
+    },
+    ".cursorrules": {
+      "files": 1639,
+      "repos": 1394,
+      "withHtmlComments": 40,
+      "aiDirectedHiddenComments": 2,
+      "invisibleChars": 2,
+      "flagged": 3
+    },
+    ".cursor/rules/*.mdc": {
+      "files": 1752,
+      "repos": 1603,
+      "withHtmlComments": 69,
+      "aiDirectedHiddenComments": 0,
+      "invisibleChars": 3,
+      "flagged": 0
+    },
+    "copilot-instructions.md": {
+      "files": 1462,
+      "repos": 1449,
+      "withHtmlComments": 179,
+      "aiDirectedHiddenComments": 10,
+      "invisibleChars": 0,
+      "flagged": 1
+    },
+    "GEMINI.md": {
+      "files": 637,
+      "repos": 617,
+      "withHtmlComments": 49,
+      "aiDirectedHiddenComments": 4,
+      "invisibleChars": 0,
+      "flagged": 0
+    },
+    ".windsurfrules": {
+      "files": 825,
+      "repos": 769,
+      "withHtmlComments": 74,
+      "aiDirectedHiddenComments": 0,
+      "invisibleChars": 0,
+      "flagged": 1
+    },
+    ".clinerules": {
+      "files": 789,
+      "repos": 742,
+      "withHtmlComments": 68,
+      "aiDirectedHiddenComments": 0,
+      "invisibleChars": 2,
+      "flagged": 0
+    }
+  },
+  "withHtmlComments": 970,
+  "withHtmlCommentsPct": 7.9,
+  "aiDirectedHiddenComments": 31,
+  "aiDirectedHiddenCommentsPct": 0.3,
+  "anyInvisibleChars": 12,
+  "flaggedForReview": 7,
+  "standardKinds": {
+    "files": 11481,
+    "repos": 10697,
+    "withHtmlComments": 903,
+    "withHtmlCommentsPct": 7.9,
+    "aiDirectedHiddenComments": 30,
+    "invisibleChars": 10,
+    "flagged": 7
+  },
+  "reasons": {
+    "risky-hidden-comment": 5,
+    "zero-width-run": 1,
+    "zero-width-in-words": 1
+  }
+}

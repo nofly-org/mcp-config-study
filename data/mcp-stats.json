@@ -1,0 +1,749 @@
+{
+  "generated": "2026-12-11T14:53:05.111Z",
+  "files": {
+    "fetched": 11694,
+    "parseFailures": 89,
+    "withServers": 10239,
+    "repos": 9411,
+    "byKind": {
+      "other JSON": 987,
+      ".mcp.json (Claude Code)": 1758,
+      ".mcp.json (nested)": 991,
+      "Cursor": 1884,
+      "VS Code": 1851,
+      "Claude Desktop": 825,
+      "Gemini CLI": 984,
+      "Codex": 959
+    },
+    "forks": 0
+  },
+  "servers": {
+    "total": 27250,
+    "byLaunch": {
+      "local": 6844,
+      "bunx": 267,
+      "remote": 6777,
+      "npx": 11058,
+      "docker": 595,
+      "uvx": 1519,
+      "yarn dlx": 3,
+      "pnpx": 14,
+      "pipx": 5,
+      "none": 47,
+      "pnpm dlx": 88,
+      "bun x": 16,
+      "npm exec": 17
+    }
+  },
+  "packageRunners": {
+    "total": 12630,
+    "npm": 11383,
+    "pypi": 1247,
+    "pin": {
+      "tag": 3734,
+      "none": 7918,
+      "exact": 958,
+      "range": 20
+    },
+    "unpinnedPct": 92.4,
+    "topPackages": [
+      [
+        "mcp-remote",
+        1742
+      ],
+      [
+        "@playwright/mcp",
+        1021
+      ],
+      [
+        "@upstash/context7-mcp",
+        871
+      ],
+      [
+        "@modelcontextprotocol/server-filesystem",
+        507
+      ],
+      [
+        "@modelcontextprotocol/server-github",
+        445
+      ],
+      [
+        "@modelcontextprotocol/server-sequential-thinking",
+        445
+      ],
+      [
+        "chrome-devtools-mcp",
+        371
+      ],
+      [
+        "shadcn",
+        329
+      ],
+      [
+        "@modelcontextprotocol/server-memory",
+        306
+      ],
+      [
+        "@supabase/mcp-server-supabase",
+        250
+      ],
+      [
+        "task-master-ai",
+        186
+      ],
+      [
+        "@modelcontextprotocol/server-postgres",
+        180
+      ],
+      [
+        "next-devtools-mcp",
+        159
+      ],
+      [
+        "@smithery/cli",
+        118
+      ],
+      [
+        "mcp-server-fetch",
+        103
+      ],
+      [
+        "@modelcontextprotocol/server-puppeteer",
+        91
+      ],
+      [
+        "firecrawl-mcp",
+        89
+      ],
+      [
+        "mcp-server-git",
+        86
+      ],
+      [
+        "tsx",
+        81
+      ],
+      [
+        "@modelcontextprotocol/server-brave-search",
+        79
+      ]
+    ],
+    "tagValues": [
+      [
+        "latest",
+        3396
+      ],
+      [
+        "next",
+        12
+      ],
+      [
+        "alpha",
+        9
+      ],
+      [
+        "canary",
+        5
+      ],
+      [
+        "beta",
+        3
+      ],
+      [
+        "lts-17-beta",
+        2
+      ],
+      [
+        "lts-17",
+        1
+      ],
+      [
+        "snapshot",
+        1
+      ]
+    ]
+  },
+  "hijackedReposByPackage": {
+    "nx": 27,
+    "@browserbasehq/mcp-server-browserbase": 3,
+    "@mastra/mcp-docs-server": 24,
+    "mcp-knowledge-graph": 5,
+    "@antv/mcp-server-chart": 4,
+    "@browserbasehq/mcp": 2,
+    "mcp-mermaid": 1,
+    "mcp-use": 2,
+    "@mcp-use/inspector": 1,
+    "@mcp-use/cli": 1,
+    "@postman/postman-mcp-server": 1
+  },
+  "docker": {
+    "total": 508,
+    "pin": {
+      "none": 415,
+      "tag": 79,
+      "digest": 14
+    }
+  },
+  "remote": {
+    "total": 6777,
+    "plainHttpNonLocal": 59
+  },
+  "knownVulnerablePins": {
+    "servers": 46,
+    "repos": 42,
+    "exactPins": 958,
+    "ofExactPinsPct": 4.8,
+    "byAdvisory": [
+      [
+        "chrome-devtools-mcp | CVE-2026-53765 | MODERATE | Chrome DevTools for agents: daemon.pid write follows symlinks in /tmp fallback runtime directory",
+        8
+      ],
+      [
+        "mcp-remote | CVE-2025-6514 | CRITICAL | mcp-remote exposed to OS command injection via untrusted MCP server connections",
+        8
+      ],
+      [
+        "trigger.dev | CVE-2026-114073 | MODERATE | Trigger.dev: Trigger CLI debug deployment logs expose resolved environment secret values",
+        5
+      ],
+      [
+        "@dynatrace-oss/dynatrace-mcp-server | CVE-2026-123811 | HIGH | `@dynatrace-oss/dynatrace-mcp-server` has Unauthenticated HTTP MCP Tool Invocation",
+        5
+      ],
+      [
+        "@dynatrace-oss/dynatrace-mcp-server | CVE-2026-123812 | LOW | @dynatrace-oss/dynatrace-mcp-server's create_dynatrace_notebook missing the human-approval gate",
+        5
+      ],
+      [
+        "@dynatrace-oss/dynatrace-mcp-server | CVE-2026-123810 | MODERATE | @dynatrace-oss/dynatrace-mcp-server has a DQL injection via parameters not documented as DQL",
+        5
+      ],
+      [
+        "@dynatrace-oss/dynatrace-mcp-server | CVE-2026-123809 | MODERATE | @dynatrace-oss/dynatrace-mcp-server has a workflow template injection via create_workflow_for_notification",
+        5
+      ],
+      [
+        "@playwright/mcp | CVE-2025-9611 | HIGH | Microsoft Playwright MCP Server vulnerable to DNS Rebinding Attack; Allows Attackers Access to All Server Tools",
+        4
+      ],
+      [
+        "trigger.dev | CVE-2026-114079 | MODERATE | Trigger.dev: Cross-environment deployment cancel",
+        4
+      ],
+      [
+        "trigger.dev | CVE-2026-114086 | MODERATE | Trigger.dev: Unauthenticated Realtime Stream Data Injection via Run FriendlyId",
+        4
+      ],
+      [
+        "trigger.dev | CVE-2026-114081 | HIGH | Trigger.dev: Cross-tenant SQL injection in the TSQL query compiler (POST /api/v1/query) via unsanitized window-function name",
+        4
+      ],
+      [
+        "trigger.dev | CVE-2026-114087 | HIGH | Trigger.dev Self-Hosted Deployment: Default Secrets allow Unauthenticated Infrastructure Compromise",
+        4
+      ],
+      [
+        "@wonderwhy-er/desktop-commander | CVE-2026-10691 | LOW | DesktopCommanderMCP is vulnerable to Uncontrolled Resource Consumption",
+        4
+      ],
+      [
+        "trigger.dev | CVE-2026-114088 | CRITICAL | Trigger.dev: V1 coordinator default-secret unauth Socket.IO",
+        3
+      ],
+      [
+        "trigger.dev | GHSA-pp95-gc86-jq6q | HIGH | Trigger.dev: Missing Authentication in Run Replay Action Allows Cross-Organization Task Execution (IDOR)",
+        3
+      ],
+      [
+        "trigger.dev | CVE-2026-114076 | MODERATE | Trigger.dev: Blind SSRF via alert-channel webhook",
+        3
+      ],
+      [
+        "trigger.dev | CVE-2026-85651 | HIGH | Trigger.dev: Run replay injects a task run into an attacker-chosen environment (cross-tenant write)",
+        3
+      ],
+      [
+        "trigger.dev | CVE-2026-85650 | HIGH | Trigger.dev: Server-side request forgery via unvalidated webhook alert-channel URL",
+        3
+      ],
+      [
+        "@modelcontextprotocol/server-filesystem | CVE-2025-53110 | HIGH | @modelcontextprotocol/server-filesystem vulnerability allows for path validation bypass via colliding path prefix",
+        2
+      ],
+      [
+        "@modelcontextprotocol/server-filesystem | CVE-2025-53109 | HIGH | @modelcontextprotocol/server-filesystem allows for path validation bypass via prefix matching and symlink handling",
+        2
+      ],
+      [
+        "@apify/actors-mcp-server | CVE-2026-50143 | HIGH | Apify Model Context Protocol (MCP) server: Actor MCP path authority injection leaks Apify token",
+        2
+      ],
+      [
+        "@apify/actors-mcp-server | CVE-2026-46341 | MODERATE | Apify Model Context Protocol (MCP) server: Domain Allowlist Bypass in fetch-apify-docs via String Prefix Matching",
+        2
+      ],
+      [
+        "chrome-devtools-mcp | CVE-2026-53766 | MODERATE | chrome-devtools-mcp: validatePath() does not canonicalize symlinks before enforcing roots",
+        2
+      ],
+      [
+        "mcp-neo4j-cypher | CVE-2025-10193 | HIGH |  Neo4j Cypher MCP server is vulnerable to DNS rebinding ",
+        2
+      ],
+      [
+        "mcp-neo4j-cypher | CVE-2026-35402 | LOW | Neo4j Labs MCP Servers: SSRF and Data Modification via read_only Mode Bypass Through CALL Procedures",
+        2
+      ],
+      [
+        "agentic-flow | CVE-2026-58195 | HIGH | Agentic-Flow: OS Command Injection in agentic-flow MCP server tools via unsanitized tool-parameter interpolation into execSync",
+        1
+      ],
+      [
+        "mcp-server-git | CVE-2025-68143 | MODERATE | mcp-server-git's unrestricted git_init tool allows repository creation at arbitrary filesystem locations",
+        1
+      ],
+      [
+        "mcp-server-git | CVE-2025-68144 | MODERATE |  mcp-server-git argument injection in git_diff and git_checkout functions allows overwriting local files",
+        1
+      ],
+      [
+        "mcp-server-git | CVE-2025-68145 | MODERATE | mcp-server-git has missing path validation when using --repository flag",
+        1
+      ],
+      [
+        "mcp-server-git | CVE-2026-27735 | MODERATE | mcp-server-git : Path traversal in git_add allows staging files outside repository boundaries",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77255 | HIGH | MCP Atlassian: Arbitrary File Read & Exfiltration (Confused Deputy) in JIRA update_issue",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77243 | HIGH | MCP Atlassian: ENABLED_TOOLS / Toolset authorization bypass",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77268 | MODERATE | MCP Atlassian: Insecure File Permissions on OAuth Token Storage",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-73497 | MODERATE | MCP Atlassian: DNS-rebinding TOCTOU bypass of the SSRF fix (CVE-2026-27826)",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77265 | MODERATE | MCP Atlassian: SSRF via DNS Rebinding in Header-Based Authentication Flow",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77267 | HIGH | mcp-atlassian has an incomplete SSRF remediation",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77261 | HIGH | MCP Atlassian: SSRF redirect protection missing for basic-auth and OAuth authentication branches",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77259 | HIGH | MCP Atlassian: Arbitrary file read via confluence_upload_attachment allows exfiltration of server credentials",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77271 | HIGH | MCP Atlassian: Incomplete path traversal fix allows intra-CWD module overwrite and RCE (bypass of GHSA-xjgw-4wvw-rgm4)",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77258 | HIGH | MCP Atlassian: Arbitrary file read/exfiltration via upload_attachment missing validate_safe_path()",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77248 | HIGH | MCP Atlassian: Unauthenticated arbitrary local file read via upload_attachment file_path, chained with missing auth on streamable-http transport",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77270 | MODERATE | MCP Atlassian: Arbitrary File Read via Upload Attachment Tools",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77260 | HIGH | MCP Atlassian: Arbitrary local file READ via unconstrained file_path in upload_attachment (Confluence + Jira)",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77247 | HIGH | MCP Atlassian: Arbitrary server-local file upload to Jira/Confluence attachments via unrestricted file_path parameters",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77272 | MODERATE | MCP Atlassian: Reflected XSS in OAuth Setup Callback Handler",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-73498 | HIGH | mcp-atlassian: Arbitrary file read via missing path validation in confluence_upload_attachment",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77250 | MODERATE | MCP Atlassian: OAuth fallback token storage writes plaintext access and refresh tokens with group-readable permissions",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77269 | MODERATE | MCP Atlassian: Path traversal in upload_attachment allows arbitrary file read (incomplete fix for CVE-2026-27825)",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77274 | HIGH | MCP Atlassian: SSRF Protection Bypass",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77266 | MODERATE | MCP Atlassian: Path traversal in upload_attachment allows arbitrary file read and exfiltration via MCP tool call",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77257 | HIGH | MCP Atlassian: HTTP upload tools accept arbitrary server-local file paths",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77262 | HIGH | MCP Atlassian: Path Traversal / Arbitrary File Read in confluence_upload_attachment MCP tool (incomplete fix of GHSA-xjgw-4wvw-rgm4)",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77249 | MODERATE | MCP Atlassian:  Incomplete fix for GHSA-7r34-79r5-rcc9: redirect-based SSRF via unhooked requests session in Jira user-permission lookup",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77253 | HIGH | MCP Atlassian: Jira and Confluence attachment upload tools can read arbitrary server-local files",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77251 | HIGH | MCP Atlassian: JIRA_PROJECTS_FILTER / CONFLUENCE_SPACES_FILTER allow forbidden-project content exfiltration (one LIVE-proven on Atlassian Cloud)",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-73496 | HIGH | mcp-atlassian: Arbitrary server-side file read via attachment upload",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77244 | CRITICAL | [mcp-atlassian] Authentication bypass in HTTP transport: AtlassianOpaqueTokenVerifier accepts any non-empty token",
+        1
+      ],
+      [
+        "mcp-atlassian | CVE-2026-77246 | HIGH | MCP Atlassian: MCP HTTP Client Server-Local File Exfiltration via Unvalidated Attachment Upload Path",
+        1
+      ],
+      [
+        "@bytebase/dbhub | CVE-2026-61742 | CRITICAL | DBHub HTTP transport DNS rebinding allows unauthenticated browser-origin SQL execution",
+        1
+      ],
+      [
+        "@bytebase/dbhub | CVE-2026-61789 | MODERATE | DBHub: MySQL and MariaDB comment interpretation bypasses read-only SQL validation",
+        1
+      ]
+    ]
+  },
+  "vulnerableEvenAtLatest": {
+    "servers": 9,
+    "repos": 7,
+    "byAdvisory": [
+      [
+        "@executeautomation/database-server | CVE-2025-59333 | HIGH | @executeautomation/database-server does not properly restrict access, bypassing a \"read-only\" mode",
+        3
+      ],
+      [
+        "short-video-maker | CVE-2026-8115 | MODERATE | short-video-maker has a path traversal vulnerability",
+        2
+      ],
+      [
+        "kaggle-mcp | CVE-2026-7149 | MODERATE | kaggle-mcp has a Path Traversal issue",
+        2
+      ],
+      [
+        "mcp-server-taskwarrior | CVE-2026-5833 | LOW | awwaiid mcp-server-taskwarrior vulnerable to command injection",
+        1
+      ],
+      [
+        "foreman-mcp-server | CVE-2026-9073 | MODERATE | foreman-mcp-server Inserts Sensitive Information into Log File",
+        1
+      ]
+    ]
+  },
+  "maliciousPinnedVersion": {
+    "servers": 1,
+    "repos": 1,
+    "byPackage": {
+      "@browserbasehq/mcp@3.0.0": 1
+    }
+  },
+  "maliciousPackage": {
+    "servers": 12,
+    "repos": 11,
+    "byPackage": {
+      "npx mcp-server-git (npm security placeholder now)": 2,
+      "npx lsp-mcp (npm security placeholder now)": 1,
+      "npx mcp-server-sentry (npm security placeholder now)": 1,
+      "npx mcp-server-fetch (npm security placeholder now)": 2,
+      "npx mcp-server-redis (npm security placeholder now)": 2,
+      "npx mcp-server-notion (npm security placeholder now)": 1,
+      "npx mcp-server-figma (npm security placeholder now)": 1,
+      "npx mcp-server-everything (npm security placeholder now)": 1,
+      "npx mcp-server-postgres (npm security placeholder now)": 1
+    }
+  },
+  "hadMaliciousRelease": {
+    "servers": 72,
+    "repos": 69,
+    "byPackage": {
+      "nx [20.9.0,20.10.0,20.11.0,20.12.0,21.5.0,21.6.0,21.7.0,21.8.0]": 28,
+      "@browserbasehq/mcp-server-browserbase [2.4.2]": 3,
+      "@mastra/mcp-docs-server [1.1.47]": 24,
+      "mcp-knowledge-graph [1.2.1]": 5,
+      "@antv/mcp-server-chart [0.10.10,0.11.10]": 4,
+      "@browserbasehq/mcp [2.1.1]": 2,
+      "mcp-mermaid [0.5.1,0.6.1]": 1,
+      "mcp-use [1.4.2,1.4.3]": 2,
+      "@mcp-use/inspector [0.6.2,0.6.3]": 1,
+      "@mcp-use/cli [2.2.6,2.2.7]": 1,
+      "@postman/postman-mcp-server [2.4.11,2.4.10,2.4.12]": 1
+    }
+  },
+  "deprecated": {
+    "servers": 1007,
+    "repos": 699,
+    "pctOfRunners": 8,
+    "byPackage": [
+      [
+        "@modelcontextprotocol/server-github",
+        445
+      ],
+      [
+        "@modelcontextprotocol/server-postgres",
+        180
+      ],
+      [
+        "@modelcontextprotocol/server-puppeteer",
+        91
+      ],
+      [
+        "@modelcontextprotocol/server-brave-search",
+        79
+      ],
+      [
+        "@stripe/mcp",
+        32
+      ],
+      [
+        "@modelcontextprotocol/server-slack",
+        25
+      ],
+      [
+        "@railway/mcp-server",
+        13
+      ],
+      [
+        "@modelcontextprotocol/server-redis",
+        12
+      ],
+      [
+        "@modelcontextprotocol/server-gitlab",
+        11
+      ],
+      [
+        "server-perplexity-ask",
+        9
+      ],
+      [
+        "mcp-deepwiki",
+        8
+      ],
+      [
+        "@modelcontextprotocol/server-google-maps",
+        8
+      ],
+      [
+        "@remotion/mcp",
+        6
+      ],
+      [
+        "@modelcontextprotocol/server-gdrive",
+        6
+      ],
+      [
+        "@dynatrace-oss/dynatrace-mcp-server",
+        6
+      ],
+      [
+        "@e2b/mcp-server",
+        5
+      ],
+      [
+        "@salesforce/mcp",
+        5
+      ],
+      [
+        "hostinger-api-mcp",
+        5
+      ],
+      [
+        "@pulumi/mcp-server",
+        4
+      ],
+      [
+        "@neondatabase/mcp-server-neon",
+        4
+      ],
+      [
+        "@composio/mcp",
+        4
+      ],
+      [
+        "@browserbasehq/mcp-server-browserbase",
+        3
+      ],
+      [
+        "@modelcontextprotocol/server-everart",
+        3
+      ],
+      [
+        "sonarqube-mcp-server",
+        3
+      ],
+      [
+        "@browserbasehq/mcp",
+        3
+      ]
+    ]
+  },
+  "missingFromRegistry": {
+    "servers": 963,
+    "repos": 424,
+    "unscoped": 171
+  },
+  "mcpRemote": {
+    "references": 1742,
+    "repos": 1140,
+    "pin": {
+      "none": 1345,
+      "tag": 221,
+      "exact": 171,
+      "range": 5
+    },
+    "vulnerablePins": 8,
+    "vulnerableRepos": 8,
+    "pinnedVersions": [
+      [
+        "0.14.3",
+        122
+      ],
+      [
+        "0.1.38",
+        8
+      ],
+      [
+        "0.1.29",
+        5
+      ],
+      [
+        "0.15.2",
+        4
+      ],
+      [
+        "0.1.36",
+        4
+      ],
+      [
+        "0.1.15",
+        3
+      ],
+      [
+        "0.1.49",
+        3
+      ],
+      [
+        "0.1.18",
+        3
+      ],
+      [
+        "0.1.43",
+        2
+      ],
+      [
+        "0.16.6",
+        2
+      ],
+      [
+        "0.1.16",
+        2
+      ],
+      [
+        "0.14.2",
+        2
+      ],
+      [
+        "0.8.3",
+        2
+      ],
+      [
+        "0.1.14",
+        1
+      ],
+      [
+        "0.15.1",
+        1
+      ],
+      [
+        "0.16.7",
+        1
+      ],
+      [
+        "0.0.5",
+        1
+      ],
+      [
+        "0.1.10",
+        1
+      ],
+      [
+        "0.16.0",
+        1
+      ],
+      [
+        "0.1.13",
+        1
+      ],
+      [
+        "0.1.0-0",
+        1
+      ],
+      [
+        "0.16.5",
+        1
+      ]
+    ]
+  },
+  "secrets": {
+    "servers": 495,
+    "files": 393,
+    "repos": 382,
+    "filesPct": 3.8,
+    "providerPatternFiles": 205,
+    "providerPatternRepos": 200,
+    "byType": {
+      "generic": 276,
+      "supabase": 102,
+      "jwt": 53,
+      "openai": 35,
+      "huggingface": 1,
+      "github": 20,
+      "notion": 5,
+      "anthropic": 11,
+      "google": 13,
+      "figma": 6,
+      "aws": 2
+    }
+  },
+  "inventedVendorScopeFamily": {
+    "servers": 152,
+    "names": 62,
+    "repos": 36,
+    "owners": 32,
+    "largestIdenticalSet": {
+      "names": 14,
+      "repos": 5
+    }
+  }
+}
