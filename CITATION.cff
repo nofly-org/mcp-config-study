@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this study or its data, please cite it as below."
+type: dataset
+title: "What 9,411 public repos run through their AI coding agents: MCP configs and rules files"
+abstract: >-
+  A study of 10,239 MCP config files from 9,411 public GitHub repositories,
+  declaring 27,250 MCP servers for Claude Code, Cursor, VS Code, Claude Desktop,
+  Gemini CLI and Codex, checked against OSV, npm and PyPI, and of 11,481 agent
+  rules files in 10,697 repositories. 92.4% of the servers launched through
+  npx or uvx pin no version. Aggregate data and scripts.
+authors:
+  - name: NoFly
+    website: "https://www.nofly.ai"
+date-released: 2026-12-11
+url: "https://github.com/nofly-org/mcp-config-study"
+repository-code: "https://github.com/nofly-org/mcp-config-study"
+# The data and text are CC BY 4.0. The scripts are Apache-2.0 (see LICENSE).
+license: CC-BY-4.0
+keywords:
+  - ai-security
+  - mcp
+  - model-context-protocol
+  - claude-code
+  - cursor
+  - npm
+  - security-research
+  - supply-chain-security
