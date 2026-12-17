@@ -345,6 +345,30 @@ const advisories = (arr, field) => {
 };
 const malware = [...malPinned, ...malPackage, ...malHistory];
 
+const byEcosystem = (kind) => {
+  const of = (arr) => arr.filter((s) => s.pkgKind === kind);
+  const r = of(runners);
+  const exact = r.filter((s) => s.pin === 'exact');
+  const [vul, vulLatest, mal, hist, miss, dep, sec] = [vulnerable, vulnLatest, [...malPinned, ...malPackage], malHistory, missing, deprecated, withSecrets].map(of);
+  // A PyPI project removed for malware answers 404, so it is counted under missingFromRegistry, never by name.
+  const live = hist.filter((s) => !s.missing);
+  return {
+    servers: r.length,
+    repos: repos(r),
+    byLaunch: count(r, (s) => s.via),
+    pin: count(r, (s) => s.pin),
+    unpinnedPct: pct(r.filter((s) => s.pin !== 'exact').length, r.length),
+    topPackages: top(count(r.filter((s) => !s.missing), (s) => s.pkg), 15),
+    knownVulnerablePins: { servers: vul.length, repos: repos(vul), exactPins: exact.length, ofExactPinsPct: pct(vul.length, exact.length) },
+    vulnerableEvenAtLatest: { servers: vulLatest.length, repos: repos(vulLatest) },
+    maliciousVersionOrPackage: { servers: mal.length, repos: repos(mal) },
+    hadMaliciousRelease: { servers: live.length, repos: repos(live), byPackage: count(live, (s) => s.pkg) },
+    missingFromRegistry: { servers: miss.length, repos: repos(miss), names: new Set(miss.map((s) => s.pkg)).size, withMalwareRecord: miss.filter((s) => s.malHistory.length || s.malPackage.length).length },
+    deprecated: kind === 'npm' ? { servers: dep.length, repos: repos(dep) } : null,
+    secrets: { servers: sec.length, repos: repos(sec) },
+  };
+};
+
 const stats = {
   generated: new Date().toISOString(),
   files: { fetched: index.length, parseFailures: parseFail, withServers: files.length, repos: repos(files), byKind: count(files, (f) => f.kind), forks: files.filter((f) => f.fork).length },
@@ -358,6 +382,7 @@ const stats = {
     topPackages: top(count(runners, (s) => s.pkg), 20),
     tagValues: top(count(runners.filter((s) => s.pin === 'tag'), (s) => s.ver), 8),
   },
+  byEcosystem: { npm: byEcosystem('npm'), pypi: byEcosystem('pypi') },
   hijackedReposByPackage: Object.fromEntries(Object.entries(malHistory.reduce((m, s) => { (m[s.pkg] ??= new Set()).add(s.repo); return m; }, {})).map(([k, v]) => [k, v.size])),
   inventedVendorScopeFamily: (() => { const scope = process.env.FAMILY_SCOPE; if (!scope) return null; const fam = missing.filter((s) => s.pkg.startsWith(`${scope}/`)); const byRepo = fam.reduce((m, s) => { (m[s.repo] ??= new Set()).add(s.pkg); return m; }, {}); const sets = Object.values(byRepo).filter((v) => v.size > 1).reduce((m, v) => { const k = [...v].sort().join(' '); m[k] = (m[k] || 0) + 1; return m; }, {}); const [set, setRepos] = Object.entries(sets).sort((a, b) => b[1] - a[1] || b[0].length - a[0].length)[0] ?? ['', 0]; return { servers: fam.length, names: new Set(fam.map((s) => s.pkg)).size, repos: Object.keys(byRepo).length, owners: new Set(Object.keys(byRepo).map((r) => r.split('/')[0])).size, largestIdenticalSet: { names: set ? set.split(' ').length : 0, repos: setRepos } }; })(),
   docker: { total: servers.filter((s) => s.pkgKind === 'docker').length, pin: count(servers.filter((s) => s.pkgKind === 'docker'), (s) => s.pin) },

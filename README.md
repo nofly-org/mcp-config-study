@@ -179,7 +179,7 @@ node scripts/analyze-mcp.mjs work results
 node scripts/analyze-rules.mjs work results
 ```
 
-The search step takes a few hours because of code search rate limits, and results change over time, so a new run will not match these numbers exactly. The analysis writes aggregates to `results/` and per-repository findings to `results/private/`. The family of invented names under a vendor-sounding scope is reported as counts only; set `FAMILY_SCOPE` to compute those counts for a scope.
+The search step takes a few hours because of code search rate limits, and results change over time, so a new run will not match these numbers exactly. The analysis writes aggregates to `results/` and per-repository findings to `results/private/`. The aggregates include `byEcosystem`: pinning, known-vulnerable pins, malware, missing names and credentials, counted separately for npm and PyPI. A PyPI project removed for malware no longer resolves, so it is counted under missing names, as `withMalwareRecord`. The published `data/mcp-stats.json` predates this split. The family of invented names under a vendor-sounding scope is reported as counts only; set `FAMILY_SCOPE` to compute those counts for a scope.
 
 ## License
 
