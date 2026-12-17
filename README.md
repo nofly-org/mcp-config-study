@@ -1,5 +1,7 @@
 # We read 27,000 MCP servers from 9,400 public repos. 92% run whatever the registry serves today.
 
+By the [NoFly](https://www.nofly.ai/?utm_source=github&utm_medium=readme&utm_campaign=mcp-config-study&utm_content=byline) team, December 2026.
+
 An MCP config is executable. `"command": "npx", "args": ["-y", "some-mcp-server"]` downloads a package and runs it with the developer's own permissions every time the agent starts. These files sit in repositories, get copied from project to project, and are more and more often written by the AI assistants they configure.
 
 We wanted to know what that looks like in practice, so we collected the MCP configs that developers have committed to public GitHub repositories and checked every server in them against the public vulnerability and malware databases.
@@ -16,6 +18,8 @@ Our [second study](https://github.com/nofly-org/agent-config-study) covers the r
 - **Pinning alone is not the fix.** 4.8% of exact pins point at versions with known advisories, such as `mcp-remote` releases affected by CVE-2025-6514, a critical command-injection bug.
 - **200 repos contain tokens in recognisable provider formats** (Supabase, OpenAI, GitHub, Anthropic, Google and others) inside MCP configs. We did not test any of them.
 - **Rules files: the hidden channel is open, but we found no live backdoor.** Of 11,481 agent rules files (CLAUDE.md, AGENTS.md, Cursor, Copilot, Gemini, Windsurf and Cline rules) in 10,697 repos, 7.9% contain HTML comments, which the agent reads but GitHub's rendered view hides. The only harmful hidden instructions we found were test cases in security scanners' own test suites.
+
+**Check your own repo.** `npx @nofly/agent check` flags what this study counts: MCP servers that run known-malicious or unpinned packages, pins to vulnerable releases, and instructions hidden in rules files. It runs on your machine, with no account. To look up a single server, search the [NoFly List](https://app.nofly.ai/noflylist?utm_source=github&utm_medium=readme&utm_campaign=mcp-config-study&utm_content=cta).
 
 ## What we collected
 
